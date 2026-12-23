@@ -199,7 +199,7 @@ window.Quarto = {
 <p>I use the magnetic field from COMSOL to find the distribution of spin–photon coupling strengths. I then divide the pentacene molecules into <span class="math inline">\(M\)</span> groups. In group <span class="math inline">\(j\)</span>, all <span class="math inline">\(N_j\)</span> molecules have the same coupling strength <span class="math inline">\(g_j\)</span>.</p>
 <p>The extended Tavis–Cummings Hamiltonian describes how these groups interact with the same cavity mode.</p>
 <p><span class="math display">\[
-\frac{\hat H}{\hbar} =
+\hat{H} =
 \Delta \hat a^\dagger \hat a
 + \sum_{j=1}^{M}\sum_{i=1}^{N_j}
 g_j \left(\hat a^\dagger\hat\sigma_{ji}^{-}
@@ -210,7 +210,7 @@ g_j \left(\hat a^\dagger\hat\sigma_{ji}^{-}
 <h3 data-anchor-id="the-lindblad-master-equation">2. The Lindblad master equation</h3>
 <p>The Hamiltonian describes how the spins and the cavity field exchange energy. To include pumping and losses, I use the Lindblad master equation.</p>
 <p><span class="math display">\[
-\dot\rho = -\frac{i}{\hbar}[\hat H,\rho] + \mathcal L\rho.
+\dot{\rho} = -i[\hat{H},\rho] + \mathcal{L}\rho.
 \]</span></p>
 <p>The term <span class="math inline">\(\mathcal L\rho\)</span> includes optical pumping, spin relaxation, spin dephasing and decay to the ground state. It also describes how the cavity gains and loses photons.</p>
 </section>
